@@ -15,8 +15,10 @@ ii. Analice los atributos y métodos de cada clase, luego, identifique las relac
   
 iii. De lo anterior, establezca una representación detallada del código fuente, usando un diagrama de clases UML y la herramienta de modelado Visual Paradigm.
   
-  R:
-  
+  R: <img width="1000" height="900" alt="imagen" src="https://github.com/user-attachments/assets/2f7c1b3a-695b-4faf-bde9-e69a91a3f106" />
+
+
 iv. Genere un código fuente Java a partir de su modelo de clases, de forma automática.
   
-  R:
+  R: <img width="1000" height="900" alt="imagen" src="https://github.com/user-attachments/assets/a02ab31f-552a-4d83-938b-328b33a08670" />
+
