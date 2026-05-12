@@ -22,3 +22,6 @@ iv. Genere un código fuente Java a partir de su modelo de clases, de forma auto
   
   R: <img width="1000" height="900" alt="imagen" src="https://github.com/user-attachments/assets/a02ab31f-552a-4d83-938b-328b33a08670" />
 
+  <img width="675" height="556" alt="imagen" src="https://github.com/user-attachments/assets/40b0055b-1efc-4212-a37b-4743523e45e6" />
+
+
